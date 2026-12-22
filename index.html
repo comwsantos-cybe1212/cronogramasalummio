@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Aprovações de cronograma</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Poppins:wght@600;700&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:#341f48;color:#fff;font:17px/1.6 Montserrat,system-ui,sans-serif}
+header{background:#28123f}img{display:block;max-width:100%;height:auto}
+.w{max-width:1080px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+header .w{padding-block:20px}header img{width:150px}
+main{padding-block:clamp(40px,7vw,84px)}
+h1{font:700 clamp(33px,5vw,52px)/1.1 Poppins,system-ui,sans-serif;letter-spacing:-.02em;margin:0;text-wrap:balance}
+main>p{margin:14px 0 0;color:#e5dcef}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:24px;margin-top:clamp(28px,4vw,44px)}
+.g a{background:#fff;color:#28123f;border-radius:18px;text-decoration:none;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.g a:hover{transform:translateY(-5px)}.g a:focus-visible{outline:4px solid #ffb800;outline-offset:4px}
+.l{height:clamp(200px,24vw,260px);display:grid;place-items:center;padding:32px}.l img{max-height:150px;width:auto;max-width:min(100%,260px)}
+.i{border-top:1px solid #dcd3e6;padding:22px 24px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.i h2{font:600 20px/1.25 Poppins,system-ui,sans-serif;margin:0}.i p{margin:2px 0 0;font-size:15px;color:#65587a}
+.b{background:#ffb800;border-radius:28px;padding:12px 26px;font:600 16px/1.25 Poppins,system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){.g a{transition:none}}
+</style></head><body>
+<header><div class="w"><img src="img/alummio.png" width="664" height="141" alt="alummiô"></div></header>
+<!-- A lista de clientes desta página está cifrada com senha (AES-GCM). Para incluir um cliente, edite a versão aberta e gere o bloco D de novo. -->
+<style>
+.porta form{max-width:440px;margin:clamp(0px,4vw,40px) auto 0;background:#fff;color:#28123f;border-radius:18px;padding:clamp(26px,6vw,44px);display:grid;gap:12px}
+.porta h1{font-size:clamp(27px,4vw,34px)}.porta p{margin:0;color:#65587a}.porta label{font-weight:500;margin-top:8px}
+.porta input{width:100%;min-height:52px;padding:10px 16px;border-radius:12px;border:2px solid #9a8bb0;background:#fff;color:#28123f;font:500 17px Montserrat,sans-serif;color-scheme:light}
+.porta button{min-height:52px;border:0;color:#28123f;cursor:pointer;margin-top:4px}.porta button:hover{background:#ffcb45}
+.porta :focus-visible{outline:3px solid #ffb800;outline-offset:3px}.porta #erro{color:#a32d17;font-weight:500;min-height:1.6em}
+</style>
+<main class="w porta" id="porta"><form id="fs"><h1>Aprovações de cronograma</h1><p>Digite a senha para ver os clientes.</p><label for="acesso">Senha</label><input id="acesso" type="password" autocomplete="off" autocapitalize="none" required><button class="b" id="entra">Entrar</button><p id="erro" role="alert"></p></form></main>
+<script>
+{
+const D={"sal": "g3qS6c/8Q6LGBnX5S6nIww==", "iv": "wAOEndVue4p34k7W", "it": 600000, "dado": "6h++f3zw/7GMx8/gt71JX1n+fre2ylVwI5l1TYgjUBgClQ5xqarsEBorTkcxHO4rqbJl5/8cUYFWxje3OyFfOry0AoXmULmP4oLSg4031xJuHADPvOSzbLt3fdm66f1DGA1+dUzaegypuYv6vQwINl2Y1DZ3fvUGi2Gbj+PhYh+ftIsTcVVZnvRsOXFEsCygrzP/1/8ZVDpSPXAitrtd3fBLLr2vDiYejsgz6KGHhVvsVOT/CAFh2YWx6MazY3HVSkATU584oNfeJTe4nJJI3aQlUgMkAxH5mNaNz1f7x20cqKj0FrCav+pnhMRefxLhdwAMst8F2yRrosKAfF1QavwoN/e6vhywHVRVuH9FLb/T27eUraGOZUa6EXOjAUA1gNAmN2thZsVQnEj+djgv/9o7wYwCma2BZzswjgPZMPGs8E/8pPXwOdNnTYsSBjIPHJ6CE2G8NNCgpW9avbQ6aIFh2VyTQTflk/m0CtQXSJXfcn85YRckQhltohn0TsQHGHsNNLeQ0AIHpKyckd6JtbQVCjwxETcetnSUmkFvlv+Dt3GtpO+ovoiBVPep/vYaj1nbKQfPHFwuHVXfhg+j7YvV83A89AsvJ8rZVmJWvxdujxQ1RKhVdWLkzpfoL7Xpve2z137EwUg21uMVWPjladUYGxTqlooywo9sap0X7Zz4HzoMBqDipWLIzPjtHZF+56Nnb6HIC9qWUBpwY9IfUjzwhapLGPNu5Lz4J+Oeo/rrhe0m22I36kCKTMC/+ssCZI6DE4VSQo1qQOyapdSM2H6M2G4ns7s3YPKvlTTbJsoDuownxEbVcGCl9fDjoWo5QmBSSbej4ggPy5r4EQWJTnNxAVp/1al4U9oi7Dsgq3LDLInpsdT3wHezF5bxqxjPYTc/jEvqFNQFxi8DPKfRcQb/Y1Ps/nbfEidBJFaIT2P3ZlD6TJI+fNaf71qWpizMrbBqhdfYU/zBzMheryu2E6Xh5Tnp+c+gK8rSXLURv6j1K59LrIpVx3cu/vM8azQDnNTx2QeWurpL3KRZbBtz67jsbPpthfh2MEjjAf6u4Vrjognrx4YlsvANZPds6yt5MfRZE9m9kLVGnOC32RX0ETzLFjJBUD2FrOA4g3inyQEdhRdM23ky18HjDT7t3WseBkvHfTsPpdqP9C6j5GFItHlGQci3fKogVLdk+HnUjTTBnJQD0HUu8W59Yb6kfX48Z2SDj7gmi6IcTLNoMApypR6W+dV331oEOmprGFOo6TlI4OsbEIpjz/vUty13zWiUBMWGQl9xe2OYL0L82uR+1xXxTT+qKpMerQR2w4Aqp32aRZxW6G4d4PbFEnO0GkWz3Q=="},CH='painel-alummio-'+D.sal,HORAS=12;
+const $=i=>document.getElementById(i),B=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
+const abre=async bruta=>{const k=await crypto.subtle.importKey('raw',bruta,'AES-GCM',false,['decrypt']);
+ const t=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:B(D.iv)},k,B(D.dado)));$('porta').outerHTML=t};
+const chave=async senha=>{const m=await crypto.subtle.importKey('raw',new TextEncoder().encode(senha),'PBKDF2',false,['deriveBits']);
+ return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:B(D.sal),iterations:D.it,hash:'SHA-256'},m,256))};
+$('fs').addEventListener('submit',async e=>{e.preventDefault();const b=$('entra');$('erro').textContent='';
+ if(!(window.crypto&&crypto.subtle)){$('erro').textContent='Este navegador não abre a página. Use o Chrome ou o Safari atualizado.';return}
+ b.disabled=true;b.textContent='Abrindo...';
+ try{const k=await chave($('acesso').value.trim());await abre(k);
+  try{localStorage.setItem(CH,JSON.stringify({k:btoa(String.fromCharCode(...k)),ate:Date.now()+HORAS*36e5}))}catch(x){}
+ }catch(x){b.disabled=false;b.textContent='Entrar';$('erro').textContent='Senha incorreta. Tente de novo.';$('acesso').select()}});
+// Neste aparelho, a senha não é pedida de novo por 12 horas.
+(async()=>{try{const g=JSON.parse(localStorage.getItem(CH));if(!g)return;if(g.ate>Date.now())await abre(B(g.k));else localStorage.removeItem(CH)}catch(x){}})();
+}
+</script></body></html>
