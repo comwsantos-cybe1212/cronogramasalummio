@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Janeiro Imprimiprinter</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#030b1f;--deep:#081739;--green:#d6006f;--gold:#ff7cc3;--ink:#fff;--soft:#b9c6e2;--line:#24386b}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Montserrat,Poppins,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border-radius:28px;border:2px solid var(--green);background:none;color:var(--ink);font:600 16px/1.3 Poppins,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.f{background:var(--green);color:#fff}
+.btn:hover{border-color:#38c6ff}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:#020817;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0 0 auto;height:10px;z-index:2;background:linear-gradient(90deg,#1ea7f2 0 25%,#ff1f9c 0 50%,#ffe100 0 75%,#0b0b0d 0)}
+.hero .cena{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;object-position:50% 60%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.hero .w{position:relative;z-index:1;min-height:clamp(480px,44vw,620px);display:grid;align-items:center;padding-block:clamp(44px,5vw,72px)}
+.hero .marca{width:min(100%,320px);margin-bottom:10px}
+.hero .btn{border-color:#ffffff;color:#fff;justify-self:start;margin-top:10px}
+.intro{display:grid;gap:14px;max-width:500px}
+.intro h1{font-size:clamp(34px,4.6vw,58px);line-height:1.05;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.intro h1 span{color:#ff2fa3}
+.intro p{color:#d5def0;font-size:17px}
+@media(max-width:800px){.hero .w{min-height:0;padding-block:40px 24px}.hero .cena{position:static;display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(transparent,#000 22%);mask-image:linear-gradient(transparent,#000 22%)}.intro{max-width:none}}
+</style>
+<style>.volta{background:#020817;padding-block:10px}.volta a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:28px;border:1px solid #ffffff88;color:#fff;font-weight:600;font-size:15px;text-decoration:none}.volta a:hover{background:#fff;color:#020817}</style>
+<nav class="volta" aria-label="Aprovações"><div class="w"><a href="/">← Voltar para aprovações</a></div></nav>
+<div id="inicio">
+<header class="hero">
+  <div class="w">
+    <div class="intro">
+      <img class="marca" src="img/logo.png" alt="Imprimiprinter" width="708" height="128">
+      <h1>Posts de janeiro da <span>Imprimiprinter</span></h1>
+      <p>Material para aprovação: 10 posts, sendo 6 carrosséis e 4 posts de feed. Abra um post para ver as peças e a legenda.</p>
+      <a class="btn" href="https://canva.link/usbrabt7y2m55tv" target="_blank" rel="noopener">Editar no Canva</a>
+    </div>
+  </div>
+  <img class="cena" src="img/hero.jpg" alt="Plotter 18S+ da Imprimiprinter em estúdio" width="1080" height="830">
+</header>
+
+<style>
+.grade{padding-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.2vw,28px);padding-bottom:64px}
+.capa{display:grid;gap:12px;align-content:start;text-decoration:none}
+.capa span.q{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--deep)}
+.capa img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.capa:hover img{transform:scale(1.03)}
+.capa .n{position:absolute;right:10px;bottom:10px;background:rgba(15,35,42,.9);color:#fff;border-radius:16px;padding:3px 12px;font-size:13px;font-weight:500}
+.capa b{font-weight:600;line-height:1.35;display:block}
+.capa small{font-size:14px;color:var(--gold);font-weight:500}
+@media(max-width:620px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}.capa b{font-size:15px}}
+</style>
+<h2 class="w s" style="padding-top:44px">Os posts</h2>
+<main class="w grade" id="grade"></main>
+<style>
+.cal{padding-bottom:72px}
+h2.s{font-size:clamp(24px,3vw,32px);line-height:1.15;letter-spacing:-.015em;font-weight:700}
+.cal>p{color:var(--soft);margin-top:6px}
+.dias{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.dias li{min-height:112px;border-radius:12px;border:1px solid var(--line);padding:10px 12px;color:var(--soft);font-size:14px}
+.dias li.p{background:#0c2563;border-color:#1ea7f2;padding:0}
+.dias a{display:block;height:100%;padding:10px 12px;color:#fff;text-decoration:none;border-radius:12px}
+.dias a:hover{background:#d6006f}
+.dias b{display:block;font-size:22px;line-height:1.2;font-weight:700}
+.dias .p b{color:#ffe100}
+.dias em{font-style:normal;display:block;margin-top:6px;font-weight:500;line-height:1.35;font-size:14px}
+@media(max-width:860px){.dias{grid-template-columns:minmax(0,1fr)}.dias li:not(.p){display:none}.dias li{min-height:0}.dias a{display:grid;grid-template-columns:44px 40px minmax(0,1fr);gap:8px;align-items:center;min-height:52px}.dias em{margin:0}}
+</style>
+<section class="w cal" aria-labelledby="tcal"><h2 class="s" id="tcal">Sugestão de datas para postagem</h2>
+<p>Clique em uma data para abrir o post.</p><ol class="dias" id="dias"></ol></section>
+</div>
+
+<style>
+.post{padding-block:22px 64px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:22px}
+.nav div{display:flex;gap:10px}
+.cols{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,10fr);gap:clamp(24px,4vw,56px);align-items:start}
+.pista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:14px;background:var(--deep);scrollbar-width:none}
+.pista::-webkit-scrollbar{display:none}
+.pista img{flex:0 0 100%;width:100%;aspect-ratio:4/5;scroll-snap-align:start;object-fit:cover}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px}
+.ctl button{width:48px;padding:0;font-size:20px}
+.ctl button:disabled{opacity:.35;cursor:default;border-color:var(--line)}
+.reel{display:block;width:100%;max-width:430px;height:auto;aspect-ratio:9/16;margin:auto;border-radius:14px;background:#020817}
+.todas{font-size:18px;font-weight:600;padding-top:26px}
+.mini{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:12px}.mini.m4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mini button{padding:0;border:3px solid transparent;border-radius:12px;overflow:hidden;background:none;cursor:pointer}
+.mini img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.mini button[aria-current=true]{border-color:var(--gold)}
+.txt{display:grid;gap:18px}
+.txt .d{color:var(--gold);font-weight:500}
+.txt h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;letter-spacing:-.015em;font-weight:700;text-wrap:balance;margin-top:-10px}
+.leg{background:var(--deep);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.4vw,28px)}
+.leg h3{font-size:16px;font-weight:600;margin-bottom:12px}
+.leg p{white-space:pre-line;overflow-wrap:anywhere}
+.leg .h{color:#6fd3ff;margin-top:18px;font-size:15px}
+.acao{display:flex;gap:12px;flex-wrap:wrap}
+.pag{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.acao .btn{flex:1 1 200px}}
+</style>
+<div id="posts"></div>
+
+<style>
+footer{border-top:1px solid var(--line)}
+footer .w{padding-block:26px;display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;color:var(--soft);font-size:14px}
+</style>
+<footer><div class="w"><span>Imprimiprinter, @imprimiprinter</span><span>Janeiro de 2027</span></div></footer>
+
+<script>
+{
+const CANVA='https://canva.link/usbrabt7y2m55tv';
+const P=[
+{
+"id": "05",
+"dia": "Terça, 05/01",
+"t": "5 projetos de impressão para começar em 2027",
+"n": 6,
+"pg": "páginas 1 a 6",
+"leg": "Todo janeiro tem uma ideia esperando para virar negócio. Se a sua envolve impressão, aqui estão 5 caminhos e a máquina que cada um pede.\n\nComente de 1 a 5 qual combina com você, ou chame no WhatsApp (11) 99998-2192 e conte o seu projeto.",
+"h": "#comunicacaovisual #negocioproprio #graficarapida #dtfuv #imprimiprinter"
+},
+{
+"id": "07",
+"dia": "Quinta, 07/01",
+"t": "Quem vai imprimir o seu projeto?",
+"n": 1,
+"pg": "página 8",
+"leg": "O cliente aprovou. A arte está pronta. E agora você depende da fila de outra gráfica?\n\nCom uma plotter de 1,80 m você imprime banner, lona, adesivo e fachada no seu tempo. A Imprimiprinter entrega com 12 meses de garantia, suporte técnico próprio e peças em estoque em São Paulo.\n\nConte o que você quer produzir em 2027: WhatsApp (11) 99998-2192.",
+"h": "#plotter #ecosolvente #comunicacaovisual #grafica #imprimiprinter"
+},
+{
+"id": "11",
+"dia": "Segunda, 11/01",
+"t": "Volta às aulas: 6 produtos para imprimir e vender",
+"n": 4,
+"pg": "páginas 10 a 13",
+"leg": "Em janeiro de 2025, pequenas e médias empresas de papelaria venderam 33,25% mais, segundo a Olist. E boa parte da lista pode levar o nome do aluno.\n\nQuem já tem máquina: monte o kit hoje e ofereça para pais e escolas. Quem ainda não tem: salve este post e veja qual produto cabe no seu projeto.\n\nQual desses sai mais aí na sua cidade?",
+"h": "#voltaasaulas #etiquetaescolar #papelariapersonalizada #dtfuv #imprimiprinter"
+},
+{
+"id": "13",
+"dia": "Quarta, 13/01",
+"t": "Toda empresa nova precisa de impressão",
+"n": 1,
+"pg": "página 15",
+"leg": "Fachada, adesivo de vitrine, banner de inauguração, uniforme, etiqueta. Negócio novo precisa aparecer, e alguém vai imprimir tudo isso.\n\nO começo do ano de 2026 teve recorde de pequenos negócios abertos para o período. Se você é da comunicação visual, é hora de bater na porta de quem está abrindo.\n\nQuer produzir com máquina própria? Fale com a gente: (11) 99998-2192.",
+"h": "#fachada #adesivodevitrine #comunicacaovisual #empreendedorismo #imprimiprinter"
+},
+{
+"id": "15",
+"dia": "Sexta, 15/01",
+"t": "Carnaval é 9 de fevereiro: o que produzir",
+"n": 4,
+"pg": "páginas 17 a 20",
+"leg": "Este ano a folia chega cedo: terça de Carnaval é 9 de fevereiro. Pedido de abadá começa a crescer ainda em janeiro, então o orçamento precisa sair agora.\n\nVai comprar máquina pensando no Carnaval? Confirme antes o prazo de entrega e instalação para a sua cidade: (11) 99998-2192.",
+"h": "#carnaval2027 #abada #dtftextil #sublimacao #imprimiprinter"
+},
+{
+"id": "18",
+"dia": "Segunda, 18/01",
+"t": "Qual máquina combina com o seu projeto?",
+"n": 6,
+"pg": "páginas 22 a 27",
+"leg": "A pergunta certa não é \"qual a melhor máquina?\". É \"o que eu vou vender?\".\n\nArraste, encontre o seu produto e salve para consultar depois. Se o seu projeto mistura mais de um, mande \"PROJETO\" no direct que o nosso time ajuda a escolher.",
+"h": "#dtf #dtfuv #sublimacao #ecosolvente #impressaouv #imprimiprinter"
+},
+{
+"id": "20",
+"dia": "Quarta, 20/01",
+"t": "Antes de comprar, imprima",
+"n": 1,
+"pg": "página 29",
+"leg": "Você não precisa decidir só pela ficha técnica. Traga a sua arte, veja a impressão sair e tire as dúvidas com quem entende da máquina.\n\nShowroom: Av. Dr. Luís Arrobas Martins, 289, Capela do Socorro, São Paulo/SP. Segunda a quinta, das 8h às 18h. Sexta, das 8h às 17h.\n\nAgende pelo WhatsApp (11) 99998-2192.",
+"h": "#showroom #plotter #comunicacaovisual #saopaulo #imprimiprinter"
+},
+{
+"id": "22",
+"dia": "Sexta, 22/01",
+"t": "Terceirizar ou imprimir: faça a sua conta",
+"n": 4,
+"pg": "páginas 31 a 34",
+"leg": "Janeiro é mês de planejar o ano, e o gasto com terceirização costuma passar batido.\n\nFaça a conta com os seus números, incluindo tinta, material e impostos. Se a máquina própria fizer sentido, há parcelamento em até 48x, sujeito à análise de crédito.\n\nMande \"CONTA\" no direct e montamos a comparação com você.",
+"h": "#gestaodegrafica #terceirizacao #plotter #comunicacaovisual #imprimiprinter"
+},
+{
+"id": "26",
+"dia": "Terça, 26/01",
+"t": "Instala Fácil em 3 passos",
+"n": 4,
+"pg": "páginas 36 a 39",
+"leg": "\"E se eu não souber instalar?\" É uma das dúvidas de quem compra a primeira máquina.\n\nNo Instala Fácil ela sai daqui pré-instalada e testada. Aí, na sua empresa, o nosso técnico acompanha a etapa final com você, on-line. Modelos de 2,20 m, 3,20 m e DTF Têxtil têm instalação presencial.\n\nDe qual cidade você é?",
+"h": "#instalafacil #plotter #dtfuv #comunicacaovisual #imprimiprinter"
+},
+{
+"id": "28",
+"dia": "Quinta, 28/01",
+"t": "Janeiro está acabando. E o seu projeto?",
+"n": 1,
+"pg": "página 41",
+"leg": "Você passou o mês planejando. Agora falta o próximo passo.\n\nChame no WhatsApp e diga três coisas: o que quer produzir, a sua cidade e quanto pretende investir. A gente indica a máquina e as condições. Parcelamento em até 48x, sujeito à análise de crédito.\n\nWhatsApp: (11) 99998-2192.",
+"h": "#negocioproprio #plotter #comunicacaovisual #empreender2027 #imprimiprinter"
+}
+];
+const $=s=>document.querySelector(s), tipo=p=>p.v?`Reels narrado, ${p.v} segundos`:p.n>1?`Carrossel, ${p.n} telas`:'Post de feed';
+const C={"05": "5 projetos", "07": "Quem vai imprimir", "11": "Volta às aulas", "13": "Empresas novas", "15": "Carnaval", "18": "Qual máquina?", "20": "Showroom", "22": "Terceirizar ou imprimir", "26": "Instala Fácil", "28": "E o seu projeto?"};
+$('#dias').innerHTML=Array.from({length:28},(_,i)=>{const d=String(i+4).padStart(2,'0'),s=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'][i%7];return C[d]?`<li class="p"><a href="#post-${d}"><span>${s}</span><b>${d}</b><em>${C[d]}</em></a></li>`:`<li><span>${s}</span><b>${d}</b></li>`}).join('');
+$('#grade').innerHTML=P.map(p=>`<a class="capa" href="#post-${p.id}"><span class="q"><img src="img/${p.id}-capa.jpg" alt="Capa do post ${p.t}" width="640" height="800"><span class="n">${p.v?'Reels':p.n>1?p.n+' telas':'Feed'}</span></span><span><small>Postar ${p.dia[0].toLowerCase()+p.dia.slice(1)}</small><b>${p.t}</b></span></a>`).join('');
+$('#posts').innerHTML=P.map((p,k)=>{const a=P[k-1],z=P[k+1];return `<article class="w post" id="v-${p.id}" hidden>
+<nav class="nav"><a class="btn" href="#inicio">← Todos os posts</a><div>${a?`<a class="btn" href="#post-${a.id}">Anterior</a>`:''}${z?`<a class="btn" href="#post-${z.id}">Próximo post</a>`:''}</div></nav>
+<div class="cols"><section aria-label="Peças">${p.v?`<video class="reel" controls playsinline poster="img/${p.id}-1.jpg" width="1080" height="1920" aria-label="${p.t}" data-src="video/reel-${p.id}.mp4"></video><p class="pag" role="status" style="text-align:center;padding-top:10px"></p>`:`<div class="pista" tabindex="0">${Array.from({length:p.n},(_,i)=>`<img src="img/${p.id}-${i+1}.jpg" loading="lazy" alt="${p.t}, tela ${i+1} de ${p.n}" width="1080" height="1350">`).join('')}</div>`}
+${p.n>1?`<div class="ctl"><button class="btn ant" aria-label="Tela anterior">←</button><span class="pos" aria-live="polite">Tela 1 de ${p.n}</span><button class="btn pro" aria-label="Próxima tela">→</button></div><h3 class="todas">Todas as telas</h3><div class="mini m${p.n}">${Array.from({length:p.n},(_,i)=>`<button aria-label="Ir para a tela ${i+1}"><img src="img/${p.id}-${i+1}.jpg" loading="lazy" alt=""></button>`).join('')}</div>`:''}</section>
+<section class="txt"><p class="d">Sugestão de postagem: ${p.dia[0].toLowerCase()+p.dia.slice(1)}<br>${tipo(p)}</p><h2>${p.t}</h2>
+<div class="acao"><button class="btn f cop">Copiar legenda</button>${p.v?'':`<a class="btn" href="${CANVA}" target="_blank" rel="noopener">Editar no Canva</a>`}</div>
+${p.v?'':`<p class="pag">No Canva, este post está ${p.n>1?'nas':'na'} ${p.pg}.</p>`}
+<div class="leg"><h3>Legenda</h3><p class="c">${p.leg}</p><p class="h">${p.h}</p></div></section></div></article>`}).join('');
+P.forEach(p=>{const v=$('#v-'+p.id),s=v.querySelector('.pista'),b=v.querySelector('.cop');
+ b.onclick=async()=>{const t=p.leg+'\n\n'+p.h;let ok=true;try{await navigator.clipboard.writeText(t)}catch(e){ok=false;const r=document.createRange();r.selectNodeContents(v.querySelector('.leg .c'));r.setEndAfter(v.querySelector('.leg .h'));const g=getSelection();g.removeAllRanges();g.addRange(r)}
+  b.textContent=ok?'Legenda copiada':'Selecionada, agora copie';setTimeout(()=>b.textContent='Copiar legenda',2500)};
+ if(p.n<2)return;
+ const at=()=>Math.round(s.scrollLeft/s.clientWidth)||0,go=i=>s.scrollTo({left:Math.max(0,Math.min(p.n-1,i))*s.clientWidth}),m=[...v.querySelectorAll('.mini button')],A=v.querySelector('.ant'),B=v.querySelector('.pro');
+ const up=()=>{const i=at();v.querySelector('.pos').textContent=`Tela ${i+1} de ${p.n}`;m.forEach((x,j)=>x.setAttribute('aria-current',j===i));A.disabled=i===0;B.disabled=i===p.n-1};
+ A.onclick=()=>go(at()-1);B.onclick=()=>go(at()+1);m.forEach((x,j)=>x.onclick=()=>{go(j);s.scrollIntoView({block:'nearest'})});s.addEventListener('scroll',up,{passive:true});
+ v.go=d=>go(at()+d);up()});
+const vid=async v=>{if(!v||v.dataset.ok)return;v.dataset.ok=1;const u=v.dataset.src,st=v.nextElementSibling;let direto=false;
+ v.onerror=()=>{if(!direto){direto=true;v.src=u}else st.textContent='Este visualizador não toca vídeo. Abra a página no Chrome ou no Safari.'};
+ v.onloadedmetadata=()=>st.textContent='';st.textContent='Carregando o vídeo...';
+ try{let a;if(u.startsWith('data:')){const t=atob(u.slice(u.indexOf(',')+1));a=new Uint8Array(t.length);for(let i=0;i<t.length;i++)a[i]=t.charCodeAt(i)}else{const q=await fetch(u);if(!q.ok)throw 0;a=await q.arrayBuffer()}
+  v.src=URL.createObjectURL(new Blob([a],{type:'video/mp4'}))}catch(e){direto=true;v.src=u}};
+let pos=0;
+const rota=()=>{document.querySelectorAll('video').forEach(x=>x.pause());const p=P.find(x=>location.hash==='#post-'+x.id),ini=$('#inicio');if(!ini.hidden)pos=scrollY;ini.hidden=!!p;P.forEach(x=>$('#v-'+x.id).hidden=x!==p);if(p)vid($('#v-'+p.id).querySelector('video'));scrollTo(0,p?0:pos)};
+addEventListener('hashchange',rota);
+addEventListener('keydown',e=>{const v=document.querySelector('.post:not([hidden])');if(v&&v.go&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();v.go(e.key==='ArrowRight'?1:-1)}});
+rota();
+}
+</script>
+</body>
+</html>
