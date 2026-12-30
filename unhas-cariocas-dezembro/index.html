@@ -490,4 +490,4 @@ const mostra=()=>{const h=location.hash.slice(1),k=ids.indexOf(h),p=k>=0;if(v.op
  for(const a of document.querySelectorAll('.dias a'))p&&h.split('-')[0]===a.hash.slice(1)?(a.setAttribute('aria-current','page'),a.parentNode.scrollTo({left:a.offsetLeft-120})):a.removeAttribute('aria-current');
  if(p){const l=[];if(k)l.push(liga(k-1,'Anterior',''));if(k<ids.length-1)l.push(liga(k+1,'Próximo','px'));$('passa').replaceChildren(...l);scrollTo(0,0);artes[k].querySelector('h2').focus({preventScroll:true})}else scrollTo(0,y)};
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&!$('grade').hidden)y=scrollY});addEventListener('hashchange',mostra);mostra();
-}</script></body></html>
+}</script><script src="/baixar.js" data-cliente="Unhas Cariocas"></script></body></html>
